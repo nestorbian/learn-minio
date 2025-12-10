@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: learn-minio
+  thymeleaf:
+    cache: false
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    encoding: UTF-8
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+minio:
+  endpoint: http://localhost:9000
+#  accesskey: minioadmin
+  accesskey: rustfsadmin
+#  secretKey: minioadmin
+  secretKey: rustfsadmin
+  bucketName: tulingmall
+
+# oss-spring-boot-starter config
+oss:
+  http:
+    enable: true
+  endpoint: http://localhost:9000
+  accessKey: rustfsadmin
+  secretKey: rustfsadmin
+  bucketName: tulingmall
